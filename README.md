@@ -2,7 +2,7 @@
 
 ## Introduction ...
 안녕하세요. 
-- 컴퓨터공학과 2학년 대학생입니다. 
+- 컴퓨터공학과 대학생입니다. 
 
 ### 📫 Contact me ...
 - [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:private102901@gmail.com)](private102901@gmail.com)
